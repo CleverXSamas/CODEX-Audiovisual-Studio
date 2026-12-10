@@ -54,3 +54,13 @@ As 22 falas foram verificadas dentro dos intervalos de suas legendas. O vídeo n
 Lipo autorizou a **versão A** de *A Lamparina do Moinho*. O download consumiu um crédito incluído no Suno Free, sem cobrança. O MP3 de origem está em `public/audio/a-lamparina-do-moinho-suno-a.mp3` e tem SHA-256 `76cd185f253c7bda9cf7f95a752b5d1ba25f2651a2a63ab50b48083021bec9f1`. [Faixa no Suno](https://suno.com/song/82913c72-abd8-49ec-8697-c6673f91a2d1)
 
 A mixagem incorpora a faixa escolhida, a locução local e os efeitos do corte. O MP4 `out/ep01-v02-preview-suno-a.mp4` tem 95 segundos, vídeo H.264 a 960 × 540 e áudio AAC estéreo a 48 kHz. O FFmpeg decodificou o arquivo sem erros. A mixagem mediu −17,10 LUFS integrados e pico real de −1,49 dBTP. O fluxo de vídeo corresponde quadro a quadro à prévia já revisada.
+
+## Corte 0.3
+
+O roteiro de 109 segundos usa as páginas 4, 5 e 8. A referência de LP admite outros números inteiros. O Auxílio, quando disponível, acontece antes do desfecho. Depois do exemplo oficial, um exercício muda o total de 8 para 6 e mantém LP 7. A margem −1 ainda produz Ordinário. O exercício é uma hipótese didática.
+
+A gravura vetorial, a luz e o avanço da água foram desenhados por código para esta montagem. No exercício, a resposta fica fora de tela até depois de uma pausa. As legendas foram ampliadas com relação ao corte anterior. Em quadros reduzidos a 400 px, foram conferidos o contraste e os limites das cartelas.
+
+A faixa A foi reaproveitada com ajuste de tempo que mantém a altura musical, a partir do MP3 preservado. Não foi preciso gerar outra música. O roteiro foi sintetizado novamente com a voz local Dora. As 23 falas ficaram dentro das janelas de legenda.
+
+A exportação Full HD de revisão tem 1.920 × 1.080 a 24 fps, 2.616 quadros e áudio AAC estéreo a 48 kHz. Os fluxos de áudio e vídeo começam juntos e têm 109 segundos. A mixagem final mediu −17,13 LUFS integrados e pico real de −1,46 dBTP. Todos os quadros e o áudio decodificaram sem erro. No próprio MP4 foram verificados o início e a parada dos dados, o avanço da água e os momentos anterior e posterior à resposta do exercício. [MP4 de revisão](../out/ep01-v03-full-locucao.mp4) · [SRT](../out/ep01-v03-full-locucao.srt)

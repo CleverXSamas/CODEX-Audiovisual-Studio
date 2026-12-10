@@ -12,15 +12,15 @@ O Remotion compõe a 1920 × 1080 e 24 fps. Uma prévia com escala 0,5 preserva 
 2. Preencher dados de cena, exemplos e referências. Calcular valores derivados a partir desses dados. Ligar diagramas, cartelas e dados animados por propriedades.
 3. Trabalhar a diagramação e o storyboard no Remotion. Reservar área para legendas e usar os mesmos tempos para sua versão incorporada e o SRT.
 4. Gravar locução natural em português brasileiro. Ajustar as entradas à gravação e revisar pausas e pronúncia. Manter a trilha original aprovada como arquivo de origem e criar a mixagem em uma faixa derivada.
-5. Renderizar MP4 de revisão, conferir em tamanho móvel e revisar a fidelidade com Lipo. Somente após revisão produzir a exportação definitiva em 1080p.
+5. Renderizar MP4 de revisão, conferir em tamanho móvel e revisar a fidelidade com Lipo. Usar a exportação Full HD como revisão de acabamento. A aprovação autoral precede a entrega definitiva.
 6. Registrar o resultado da revisão, a edição do sistema, a revisão do Git e os créditos dos recursos. A publicação depende de autorização de Lipo.
 
 ## Organização
 
 - `data/` contém edição da regra, faixas de Intensidade, exemplo e roteiro temporizado. A timeline consome o JSON.
-- `src/` contém a composição Remotion e os componentes que reagem ao quadro atual e às propriedades.
+- `src/` contém a composição Remotion. A gravura animada do moinho, a projeção dos dados, as cartelas, a régua e as legendas respondem ao tempo da cena e aos dados do roteiro.
 - `public/audio/` recebe originais locais. `out/` contém exportações e arquivos derivados.
-- `scripts/` contém verificações do exemplo, legendas e etapas do FFmpeg.
+- `scripts/` contém os testes das regras e do roteiro, o preparo da trilha e dos efeitos, a locução local e a exportação FFmpeg.
 
 ## Direção de arte em revisão
 

@@ -31,3 +31,13 @@ test('legendas cabem na cena sem sobreposição e com até duas linhas', () => {
     }
   }
 });
+
+test('exercício difere de Iara apenas pelo total e dá Ordinário com margem −1', () => {
+  const {total, threshold} = episode.practice;
+  assert.equal(threshold, rules.example.threshold);
+  assert.notEqual(total, summarizeRoll(rules.example, rules.intensities).total);
+  assert.equal(total - threshold, -1);
+  assert.equal(intensityFor(total - threshold, rules.intensities)?.name, 'Ordinário');
+  const exercise = episode.scenes.find(({id}) => id === 'practice');
+  assert.ok(exercise.cues[1][0] - exercise.cues[0][1] >= 2);
+});

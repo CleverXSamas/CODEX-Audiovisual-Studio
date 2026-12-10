@@ -15,16 +15,21 @@ npm run preview
 
 A prévia usa 960 × 540 a 24 quadros por segundo. O render escreve o MP4 com legendas incorporadas e o SRT para revisão em `out/`. O nome do arquivo inclui a revisão do corte e, quando houver áudio, indica se o arquivo contém trilha de estudo sem narração ou locução. Os tempos das legendas do piloto indicam a leitura prevista até a entrada da locução gravada.
 
-### Prévia com trilha de estudo
+### Corte atual do Episódio I
 
-A trilha e os efeitos são gerados localmente por `scripts/score.py`. O script usa Python 3.12, NumPy e SciPy e escreve arquivos WAV em `public/audio/`.
+O corte v03 usa a versão A de *A Lamparina do Moinho*, escolhida por Lipo, como fonte da música. O MP3 recebido do Suno fica em `public/audio/a-lamparina-do-moinho-suno-a.mp3`. O preparo cria uma cópia ajustada ao novo tempo sem modificar o arquivo recebido. A ambiência de água e o contato dos dados são gerados por código.
 
 ```sh
-python3 scripts/score.py
-npm run preview -- --music public/audio/trilha-estudo-v02.wav public/audio/efeitos-v02.wav
+python3 scripts/soundscape.py
+.voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin --output public/audio/voz-kokoro-v03.wav
+npm run render -- public/audio/voz-kokoro-v03.wav public/audio/trilha-suno-a-v03.wav public/audio/efeitos-v03.wav
 ```
 
-A trilha de estudo permite revisar a atmosfera enquanto a faixa original do Suno está indisponível. A [direção de locução](docs/locucao-ep01.md) contém uma amostra de audição e as marcações para a gravação humana.
+O MP4 de revisão em Full HD e o SRT saem em `out/`. Para uma prévia em 960 × 540, use `npm run preview` com as mesmas faixas.
+
+### Trilha instrumental local
+
+O arquivo `public/audio/trilha-estudo-v02.wav` foi usado na revisão anterior e permanece disponível como alternativa. A [direção de locução](docs/locucao-ep01.md) contém uma amostra de audição e as marcações para uma gravação humana.
 
 ### Com áudio de produção
 
@@ -48,8 +53,8 @@ O terceiro arquivo é opcional. A mixagem adapta as faixas para 48 kHz, reduz a 
 O roteiro de `data/ep01.json` também pode ser narrado localmente com **Kokoro ONNX**. O script usa o pacote `kokoro-onnx==0.5.0`, o modelo `kokoro-v1.0.int8.onnx` e o banco `voices-v1.0.bin` da [distribuição Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1). A voz padrão é Dora, em português brasileiro. No workspace Cloud, a instalação e os arquivos de modelo estão em `.voice/`, fora do Git.
 
 ```sh
-.voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin
-npm run preview -- public/audio/voz-kokoro-v02.wav public/audio/a-lamparina-do-moinho-suno-a.mp3 public/audio/efeitos-v02.wav
+.voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin --output public/audio/voz-kokoro-v03.wav
+npm run preview -- public/audio/voz-kokoro-v03.wav public/audio/trilha-suno-a-v03.wav public/audio/efeitos-v03.wav
 ```
 
 Cada fala é produzida na janela da legenda correspondente. O script expande `LP`, `d8` e `d4` para pronúncia. O FFmpeg ajusta a duração quando necessário e faz a mixagem com trilha e efeitos. Os arquivos WAV originais permanecem disponíveis para substituir locução ou música.

@@ -18,3 +18,11 @@
 
 - Geração local de narração sintética em português brasileiro a partir das legendas temporizadas.
 - Produção de duas trilhas instrumentais no plano Suno Free para revisão autoral.
+
+## 0.3.0 · Corte ampliado de As Provações
+
+- Nova ilustração vetorial animada do moinho, usada para ligar abertura, risco e custo na cena.
+- Limiar e rolagem recebem cenas próprias. A régua de Intensidade revela as faixas junto da explicação.
+- Inclui a escolha de outro LP inteiro, a ordem de resolução de Auxílio e um exercício com margem −1.
+- Legendas maiores, vozes reajustadas e efeitos de água e dados sincronizados com a imagem.
+- Adaptação da faixa A do Suno para a duração de 109 segundos e exportação Full HD de revisão.

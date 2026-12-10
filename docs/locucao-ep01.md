@@ -17,13 +17,15 @@ Compare se a pergunta desperta curiosidade, se “Limiar da Provação” soa na
 | Início | Bloco | Direção |
 | --- | --- | --- |
 | 0:00 | Abertura | Comece junto de Iara, com curiosidade contida. |
-| 0:05 | O sinal | Faça uma pausa depois da pergunta. A urgência vem da situação. |
-| 0:17 | Atributos | Diferencie Instinto e Cognição pelo papel de cada um. Diga “dê oito” e “dê quatro”. |
-| 0:33 | Limiar e dados | Acentue “antes”. Leia a lista de referência em um único fôlego. Dê espaço ao resultado dos dados. |
-| 0:50 | Margem | Separe mentalmente “oito menos sete” de “mais um”. |
-| 1:01 | Intensidades | Dê peso à expressão “sucesso com custo”. |
-| 1:17 | Desfecho | Deixe uma pausa entre o pedido compreendido e a água cobrindo o caminho. |
-| 1:29 | Encerramento | Retome o tom de conversa. |
+| 0:08 | O sinal | A incerteza e a consequência definem quando pedir os dados. |
+| 0:19 | Atributos | Diferencie Instinto e Cognição na cena. Diga “dê oito” e “dê quatro”. |
+| 0:32 | Limiar | Acentue “antes”. Diga a lista de referência em um único fôlego. |
+| 0:45 | Dados | Dê espaço aos resultados antes do total. |
+| 0:57 | Margem | Separe “oito menos sete” de “mais um”. |
+| 1:07 | Intensidades | Dê peso à expressão “sucesso com custo”. |
+| 1:21 | Desfecho | Faça uma pausa entre a compreensão do sinal e a água cobrindo o caminho. |
+| 1:31 | Exercício | Reserve um intervalo após a pergunta. Revele a resposta com calma. |
+| 1:43 | Encerramento | Retome o tom de conversa. |
 
 O texto completo acompanha as legendas do corte. Grave em uma faixa seca, sem música, preferencialmente WAV mono a 48 kHz, com uma tomada por bloco ou uma tomada corrida com pausas. MP3 e M4A também podem ser usados para a primeira passagem. Mantenha os originais e autorize o uso da gravação no episódio. A montagem será ajustada ao andamento da leitura real.
 

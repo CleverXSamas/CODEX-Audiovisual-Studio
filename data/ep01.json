@@ -3,16 +3,19 @@
   "title": "As Provações",
   "episode": "Episódio I",
   "locale": "pt-BR",
-  "cut": "v02",
-  "credits": "C.O.D.E.X. · Um RPG de Lipo",
+  "cut": "v03",
+  "credits": "Um RPG de Lipo",
+  "practice": {"total": 6, "threshold": 7},
   "scenes": [
-    {"id":"opening","seconds":5,"cues":[[0.6,4.65,"Uma luz pisca no moinho.\nIara tenta entender o sinal."]]},
-    {"id":"stakes","seconds":12,"cues":[[0.3,4.05,"É um pedido de socorro?\nEsperar pode pôr alguém em risco."],[4.25,8.85,"Quando o desfecho é incerto e a consequência\nimporta, a mesa usa uma Provação."],[9,11.7,"Diga seu objetivo\ne como você vai agir."]]},
-    {"id":"attributes","seconds":16,"cues":[[0.3,4.75,"Escolha a dupla de atributos\nque representa a abordagem."],[4.95,10.1,"Iara presta atenção à luz com Instinto\ne tenta entender o padrão com Cognição."],[10.3,15.65,"Cada atributo fornece um dado.\nPara Iara, um d8 de Instinto e um d4 de Cognição."]]},
-    {"id":"roll","seconds":17,"cues":[[0.3,4.55,"Antes dos dados, o Mestre anuncia\no Limiar da Provação, ou LP."],[4.75,8.8,"Cinco, sete, nove e onze são referências.\nAqui, o Mestre escolheu sete."],[9.05,13.35,"Role os dois dados.\nIara tira cinco e três."],[13.55,16.7,"Some os dados.\nO total de Iara é oito."]]},
-    {"id":"margin","seconds":11,"cues":[[0.3,4.7,"Agora, subtraia o Limiar do total.\nOito menos sete dá mais um."],[4.95,7.95,"Essa diferença tem nome.\nÉ a margem."],[8.15,10.75,"A margem indica\na Intensidade do resultado."]]},
-    {"id":"intensity","seconds":16,"cues":[[0.3,4.65,"A escala tem cinco Intensidades.\nRuinoso e Malogrado são falhas."],[4.85,8.8,"Notável e Absoluto\nsão as faixas mais altas de sucesso."],[9,12.95,"Ordinário vai de menos um a mais um.\nÉ um sucesso com custo."],[13.15,15.65,"O mais um de Iara\ncai em Ordinário."]]},
-    {"id":"outcome","seconds":12,"cues":[[0.3,4.55,"Iara entende o pedido de socorro.\nEla conseguiu o que queria."],[4.75,9.05,"Enquanto ela esperava pela próxima luz,\na água cobriu o caminho mais fácil."],[9.25,11.7,"O custo precisa\nfazer sentido na cena."]]},
-    {"id":"closing","seconds":6,"cues":[[0.45,5.45,"No próximo episódio, veja quando usar\na Rolagem Alta e a Rolagem Baixa."]]}
+    {"id":"opening","seconds":8,"cues":[[0.55,4.15,"Uma luz pisca no moinho.\nÉ um pedido de socorro?"],[4.4,7.7,"Iara tenta decifrar o sinal\nantes que seja tarde."]]},
+    {"id":"stakes","seconds":11,"cues":[[0.35,5.5,"Use uma Provação quando o resultado é incerto\ne a consequência importa."],[5.8,10.65,"Diga o que você quer fazer\ne como seu personagem vai agir."]]},
+    {"id":"attributes","seconds":13,"cues":[[0.25,4.15,"Escolha dois atributos que representem\na sua abordagem."],[4.45,8.55,"Iara usa Instinto para perceber a luz\ne Cognição para interpretar o sinal."],[8.85,12.7,"Cada atributo dá um dado.\nAqui, um d8 e um d4."]]},
+    {"id":"threshold","seconds":13,"cues":[[0.25,4.6,"Antes da rolagem, o Mestre anuncia\no Limiar da Provação, ou LP."],[4.9,8.8,"Cinco, sete, nove e onze são referências.\nO Mestre pode escolher outro inteiro."],[9.1,12.65,"Nesta cena,\no Limiar é sete."]]},
+    {"id":"roll","seconds":12,"cues":[[0.45,4.1,"Iara rola os dois dados.\nSai cinco no d8 e três no d4."],[4.35,7.35,"Cinco mais três.\nO total é oito."],[7.65,11.65,"Se houver Auxílio, ele é resolvido\nantes de fechar o resultado."]]},
+    {"id":"margin","seconds":10,"cues":[[0.25,4.35,"Do total, subtraia o Limiar.\nOito menos sete dá mais um."],[4.6,9.65,"Essa diferença é a margem.\nEla aponta a Intensidade do resultado."]]},
+    {"id":"intensity","seconds":14,"cues":[[0.35,4.35,"Ruinoso e Malogrado\nsão faixas de falha."],[4.65,8.55,"Notável e Absoluto são as duas\nfaixas mais altas de sucesso."],[8.8,13.7,"De menos um a mais um, é Ordinário.\nA ação dá certo, com um custo."]]},
+    {"id":"outcome","seconds":10,"cues":[[0.3,4.4,"Com margem de mais um, Iara\nentende o pedido de socorro."],[4.7,9.75,"Enquanto ela espera pela próxima luz,\na água cobre o caminho mais fácil."]]},
+    {"id":"practice","seconds":12,"cues":[[0.35,4.25,"E se o total fosse seis, com Limiar sete?\nQual seria a Intensidade?"],[6.65,11.7,"Seis menos sete dá menos um.\nAinda é Ordinário. Sucesso com custo."]]},
+    {"id":"closing","seconds":6,"cues":[[0.4,5.5,"No próximo episódio, descubra quando usar\na Rolagem Alta e a Rolagem Baixa."]]}
   ]
 }
