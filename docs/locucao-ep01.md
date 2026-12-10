@@ -36,3 +36,7 @@ O [Clube da Voz](https://clubedavoz.com.br/) é o primeiro catálogo para este c
 - Roberto Rocha disponibiliza repertórios coloquial e clássico, úteis para comparar duas interpretações. [Perfil e demos](https://clubedavoz.com.br/locutores/locutor-robertorocha/)
 
 As indicações consideram as categorias disponíveis nos perfis. A decisão de elenco depende de uma leitura do mesmo trecho por cada pessoa, das condições de gravação e do orçamento. O [Voice123](https://voice123.com/pages/categories/e-learning-voice-actors/) oferece um segundo caminho para organizar uma audição dirigida.
+
+## Alternativa de revisão sem contratação
+
+O corte narrado usa a voz sintética Dora, do modelo Kokoro, gerada localmente a partir do roteiro em português brasileiro. Cada fala acompanha a respectiva legenda. As orientações acima continuam disponíveis para gravar uma versão humana.

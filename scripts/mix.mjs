@@ -15,7 +15,8 @@ export function mixAudio(run, {video, output, duration, voice, music, effects}) 
   if (effects) channels.push(`[${audio.length}:a]${fit},volume=-10dB[effects]`);
   const source = `${voice ? '[voice][ducked]' : '[music]'}${effects ? '[effects]' : ''}`;
   const sum = audio.length > 1 ? `amix=inputs=${audio.length}:normalize=0,` : '';
-  channels.push(`${source}${sum}alimiter=limit=0.85:level=false:latency=true[mix]`);
+  const normalize = voice ? ',loudnorm=I=-17:TP=-1.5:LRA=9,aresample=48000' : '';
+  channels.push(`${source}${sum}alimiter=limit=0.85:level=false:latency=true${normalize}[mix]`);
 
   run('ffmpeg', [
     '-hide_banner', '-loglevel', 'warning', '-y',

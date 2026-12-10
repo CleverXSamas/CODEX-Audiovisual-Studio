@@ -13,3 +13,8 @@
 - Nova sequência para mostrar o custo de Ordinário na cena.
 - Trilha instrumental de estudo e efeitos dos dados produzidos localmente por código.
 - Prévia com música e efeitos, exportada em caminho próprio e preparada para a locução humana.
+
+## Locução do corte 0.2 · Revisão de áudio
+
+- Geração local de narração sintética em português brasileiro a partir das legendas temporizadas.
+- Produção de duas trilhas instrumentais no plano Suno Free para revisão autoral.

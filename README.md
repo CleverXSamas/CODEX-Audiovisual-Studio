@@ -35,10 +35,21 @@ npm run preview -- public/audio/voz.wav public/audio/trilha-original.wav
 npm run render -- public/audio/voz.wav public/audio/trilha-original.wav public/audio/efeitos.wav
 ```
 
-O terceiro arquivo é opcional. A mixagem adapta as faixas para 48 kHz, reduz a música durante as falas, aplica fades nas pontas da trilha e limita picos. A exportação de revisão e a Full HD usam H.264 com vídeo YUV 4:2:0 e, com áudio, AAC. O render tenta decodificar todo o MP4 com FFmpeg e informa os metadados com FFprobe.
+O terceiro arquivo é opcional. A mixagem adapta as faixas para 48 kHz, reduz a música durante as falas, aplica fades nas pontas da trilha e limita picos. Quando há locução, o alvo de volume integrado do MP4 é −17 LUFS. A exportação de revisão e a Full HD usam H.264 com vídeo YUV 4:2:0 e, com áudio, AAC. O render tenta decodificar todo o MP4 com FFmpeg e informa os metadados com FFprobe.
 
 ## Registro editorial
 
 - [Arquitetura, direção de arte, dependências e série](docs/arquitetura.md)
 - [Fonte e revisão do piloto](docs/piloto.md)
 - [Histórico de produção](CHANGELOG.md)
+
+### Locução sintética de revisão
+
+O roteiro de `data/ep01.json` também pode ser narrado localmente com **Kokoro ONNX**. O script usa o pacote `kokoro-onnx==0.5.0`, o modelo `kokoro-v1.0.int8.onnx` e o banco `voices-v1.0.bin` da [distribuição Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1). A voz padrão é Dora, em português brasileiro. No workspace Cloud, a instalação e os arquivos de modelo estão em `.voice/`, fora do Git.
+
+```sh
+.voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin
+npm run preview -- public/audio/voz-kokoro-v02.wav public/audio/trilha-original.wav public/audio/efeitos-v02.wav
+```
+
+Cada fala é produzida na janela da legenda correspondente. O script expande `LP`, `d8` e `d4` para pronúncia. O FFmpeg ajusta a duração quando necessário e faz a mixagem com trilha e efeitos. Os arquivos WAV originais permanecem disponíveis para substituir locução ou música.

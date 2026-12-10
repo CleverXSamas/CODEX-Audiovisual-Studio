@@ -3,3 +3,4 @@ out/
 public/audio/*
 !public/audio/.gitkeep
 .env
+/.voice/

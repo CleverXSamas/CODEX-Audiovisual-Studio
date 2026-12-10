@@ -40,3 +40,11 @@ O MP4 de revisão tem 59 segundos, 960 × 540, 24 fps e 1.416 quadros em H.264. 
 O corte de 95 segundos amplia a explicação do LP, a leitura das Intensidades e o desfecho de Iara. A trilha instrumental de estudo e os efeitos foram escritos por código, em ré dórico, com cordas dedilhadas, bordões graves e percussão pontual. O roteiro e a marcação ficam prontos para receber uma gravação humana. A faixa original do Suno pode entrar na mixagem assim que for identificada. [Direção de locução e pesquisa de elenco](locucao-ep01.md)
 
 A prévia musical foi exportada com vídeo H.264 de 960 × 540 a 24 fps e áudio AAC estéreo. Os 2.280 quadros foram decodificados sem erros. A revisão visual incluiu quadros das oito cenas à largura de 390 px. A mixagem instrumental mediu −24,15 LUFS integrados e pico real de −9,88 dBTP. O sincronismo e a inteligibilidade da locução ficam para a revisão com a gravação.
+
+## Corte narrado de revisão
+
+A narração sintética usa Kokoro ONNX v1.0 int8 e a voz brasileira Dora. Foi gerada localmente e temporizada a partir das legendas do corte de revisão. O modelo é licenciado sob Apache 2.0. Os arquivos de modelo ficam fora do Git. [Modelo Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)
+
+O Suno Free gerou duas versões de **A Lamparina do Moinho** para este episódio. A geração é para uso não comercial nos termos do plano. [Versão A](https://suno.com/song/82913c72-abd8-49ec-8697-c6673f91a2d1) · [Versão B](https://suno.com/song/9073effe-c3c9-469a-a4f3-fc2ae2493596) · [Condições do Suno Free](https://help.suno.com/en/articles/2416769)
+
+As 22 falas foram verificadas dentro dos intervalos de suas legendas. O vídeo narrado com a trilha local tem 95 segundos e áudio AAC estéreo a 48 kHz. A mixagem mediu −17,16 LUFS integrados e pico real de −1,49 dBTP. O FFmpeg decodificou os 2.280 quadros e o áudio sem erros. O download do Suno ainda depende da confirmação de um crédito gratuito. A prévia narrada disponível usa a trilha instrumental local.
