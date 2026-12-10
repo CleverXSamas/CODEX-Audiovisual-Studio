@@ -1,0 +1,38 @@
+# Direção de locução · As Provações
+
+Locução humana em português brasileiro. A cena começa como uma história contada à mesa. A explicação seguinte mantém o mesmo tom, com os números pronunciados com clareza e uma pausa para o público acompanhar a imagem.
+
+## Amostra para escolher a voz
+
+Peça uma leitura de cerca de 20 a 25 segundos. O trecho testa tanto a narração quanto a explicação de regras.
+
+> Uma luz pisca no moinho. Iara tenta entender o sinal. É um pedido de socorro?
+>
+> Antes dos dados, o Mestre anuncia o Limiar da Provação. Aqui, sete. Iara tira cinco e três. Oito menos sete dá mais um. Essa diferença é a margem.
+
+Compare se a pergunta desperta curiosidade, se “Limiar da Provação” soa natural e se os números continuam fáceis de acompanhar em volume baixo.
+
+## Marcações do corte de revisão
+
+| Início | Bloco | Direção |
+| --- | --- | --- |
+| 0:00 | Abertura | Comece junto de Iara, com curiosidade contida. |
+| 0:05 | O sinal | Faça uma pausa depois da pergunta. A urgência vem da situação. |
+| 0:17 | Atributos | Diferencie Instinto e Cognição pelo papel de cada um. Diga “dê oito” e “dê quatro”. |
+| 0:33 | Limiar e dados | Acentue “antes”. Leia a lista de referência em um único fôlego. Dê espaço ao resultado dos dados. |
+| 0:50 | Margem | Separe mentalmente “oito menos sete” de “mais um”. |
+| 1:01 | Intensidades | Dê peso à expressão “sucesso com custo”. |
+| 1:17 | Desfecho | Deixe uma pausa entre o pedido compreendido e a água cobrindo o caminho. |
+| 1:29 | Encerramento | Retome o tom de conversa. |
+
+O texto completo acompanha as legendas do corte. Grave em uma faixa seca, sem música, preferencialmente WAV mono a 48 kHz, com uma tomada por bloco ou uma tomada corrida com pausas. MP3 e M4A também podem ser usados para a primeira passagem. Mantenha os originais e autorize o uso da gravação no episódio. A montagem será ajustada ao andamento da leitura real.
+
+## Pesquisa de elenco
+
+O [Clube da Voz](https://clubedavoz.com.br/) é o primeiro catálogo para este corte. Ele reúne amostras de profissionais e permite buscar por tutorial, vídeo de treinamento ou narração de documentário.
+
+- Carol Leiderfarb tem um repertório de interpretação natural e conversada e cita treinamento e cursos on-line no perfil. [Perfil e demos](https://clubedavoz.com.br/locutores/locutora-carolleider/)
+- Nicole Cordery tem repertório de contação de histórias, leitura amigável e locução institucional. [Perfil e demos](https://clubedavoz.com.br/locutores/locutora-nicolecordery/)
+- Roberto Rocha disponibiliza repertórios coloquial e clássico, úteis para comparar duas interpretações. [Perfil e demos](https://clubedavoz.com.br/locutores/locutor-robertorocha/)
+
+As indicações consideram as categorias disponíveis nos perfis. A decisão de elenco depende de uma leitura do mesmo trecho por cada pessoa, das condições de gravação e do orçamento. O [Voice123](https://voice123.com/pages/categories/e-learning-voice-actors/) oferece um segundo caminho para organizar uma audição dirigida.

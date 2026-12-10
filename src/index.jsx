@@ -77,7 +77,7 @@ function Frontispiece({t, closing = false}) {
   </>;
 }
 
-function Mill({t}) {
+function Mill({t, flooded = 0}) {
   const width = 650;
   return <g transform="translate(1050 265)">
     <rect width={width} height="493" fill="#efdbb8" stroke={gold} strokeWidth="3"/>
@@ -93,7 +93,7 @@ function Mill({t}) {
     <path d="M449 367H549M499 317V417M463 331L535 403M535 331L463 403" stroke={ink} strokeWidth="4"
       transform={`rotate(${t*3} 499 367)`}/>
     {[0,1,2,3].map((line) => <path key={line}
-      d={`M72 ${413+line*13}q40 -15 80 0t80 0t80 0t80 0t80 0t80 0`}
+      d={`M72 ${413+line*13-flooded*(40-line*10)}q40 -15 80 0t80 0t80 0t80 0t80 0t80 0`}
       fill="none" stroke={red} strokeOpacity=".56" strokeWidth="3"/>)}
   </g>;
 }
@@ -132,16 +132,22 @@ function Roll({t}) {
   return <>
     <Type x={960} y={289} size={82} center>O Limiar vem antes dos dados</Type>
     <Type x={425} y={465} size={52} center color={red}>Limiar da Provação</Type>
-    <Type x={425} y={667} size={177} center>{example.threshold}</Type>
+    <g opacity={progress(t,7,8.1)}>
+      <Type x={425} y={667} size={177} center>{example.threshold}</Type>
+    </g>
+    <g opacity={progress(t,4.4,5.1)}>
+      <Type x={425} y={744} size={32} center label>LP de referência</Type>
+      <Type x={425} y={798} size={44} center color={red}>{rules.referenceThresholds.join('  ·  ')}</Type>
+    </g>
     <path d="M725 409V797" stroke={gold} strokeWidth="2"/>
     {example.dice.map((die, i) => {
       const x = 1013+i*440;
-      return <g key={die.attribute} opacity={progress(t,4.1+i*.12,4.5+i*.12)}>
-        <Die {...die} x={x} y={528} radius={145} time={t-4.4} delay={i*.18} color={i ? 'gold' : 'red'}/>
-        <Type opacity={progress(t,6.1+i*.18,6.55+i*.18)} x={x} y={716} size={44} center>{`d${die.sides} · ${die.value}`}</Type>
+      return <g key={die.attribute} opacity={progress(t,9.2+i*.12,9.65+i*.12)}>
+        <Die {...die} x={x} y={528} radius={145} time={t-9.55} delay={i*.18} color={i ? 'gold' : 'red'}/>
+        <Type opacity={progress(t,11.3+i*.18,11.75+i*.18)} x={x} y={716} size={44} center>{`d${die.sides} · ${die.value}`}</Type>
       </g>;
     })}
-    <g opacity={progress(t,7.4,8.0)}>
+    <g opacity={progress(t,13.45,14.15)}>
       <Type x={1233} y={816} size={61} center color={red}>{`Total  ${example.dice.map((d) => d.value).join(' + ')} = ${result.total}`}</Type>
     </g>
   </>;
@@ -152,7 +158,7 @@ function Margin({t}) {
     <Type x={960} y={338} size={104} center>Do total à margem</Type>
     <Type x={960} y={436} size={54} center color={red}>Total − Limiar da Provação</Type>
     <Type x={707} y={682} size={172} center>{`${result.total} − ${example.threshold}`}</Type>
-    <g opacity={progress(t,2.1,2.7)}>
+    <g opacity={progress(t,3.25,3.9)}>
       <Type x={1046} y={682} size={160} center color={red}>=</Type>
       <rect x={1190} y={514} width={296} height={218} rx={5} fill={red}/>
       <Type x={1338} y={680} size={155} center color="#fff4dd">{signed(result.margin)}</Type>
@@ -161,7 +167,7 @@ function Margin({t}) {
 }
 
 function Intensity({t}) {
-  const opacity = progress(t,.7,1.5);
+  const opacity = progress(t,9,9.65);
   return <>
     <Type x={960} y={308} size={93} center>A margem indica a Intensidade</Type>
     <path d="M130 553H1790" stroke={gold} strokeWidth="4"/>
@@ -169,18 +175,39 @@ function Intensity({t}) {
       const x = 280+i*340;
       const active = band === result.intensity;
       const textColor = active && opacity > 0.65 ? '#fff4dd' : ink;
-      return <g key={band.name}>
+      const entry = active ? 0.85 : i < 2 ? 0.85 : 4.65;
+      const reveal = progress(t,entry,entry+0.65);
+      return <g key={band.name} opacity={reveal}>
         <rect x={x-161} y="464" width="322" height="178" fill={paper} stroke={gold} strokeWidth="2"/>
         {active && <rect x={x-161} y="464" width="322" height="178" fill={red} opacity={opacity}/>}
         <Type x={x} y={533} size={48} color={textColor} center>{band.name}</Type>
         <Type x={x} y={601} size={37} color={textColor} center label>{rangeLabel(band)}</Type>
       </g>;
     })}
-    <Type x={960} y={773} size={72} center color={red}>{`${signed(result.margin)} · Sucesso com custo`}</Type>
+    <g opacity={progress(t,13.0,13.65)}>
+      <Type x={960} y={773} size={72} center color={red}>{`${signed(result.margin)} · Sucesso com custo`}</Type>
+    </g>
   </>;
 }
 
-const scenes = {opening: Frontispiece, stakes: Stakes, attributes: Attributes, roll: Roll, margin: Margin, intensity: Intensity, closing: Frontispiece};
+function Outcome({t}) {
+  const flood = progress(t,4.9,8.6);
+  return <>
+    <Type x={138} y={360} size={82}>O pedido de socorro</Type>
+    <g opacity={progress(t,.8,1.4)}>
+      <Diamond x={160} y={503} size={10}/>
+      <Type x={196} y={520} size={51}>Iara compreende o sinal</Type>
+    </g>
+    <g opacity={progress(t,4.5,5.2)}>
+      <Diamond x={160} y={610} size={10}/>
+      <Type x={196} y={626} size={51}>A água cobre o caminho</Type>
+      <Type x={196} y={690} size={51}>mais fácil</Type>
+    </g>
+    <Mill t={t} flooded={flood}/>
+  </>;
+}
+
+const scenes = {opening: Frontispiece, stakes: Stakes, attributes: Attributes, roll: Roll, margin: Margin, intensity: Intensity, outcome: Outcome, closing: Frontispiece};
 
 function Caption({cue}) {
   if (!cue) return null;

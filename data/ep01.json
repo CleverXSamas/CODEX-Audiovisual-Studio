@@ -3,14 +3,16 @@
   "title": "As Provações",
   "episode": "Episódio I",
   "locale": "pt-BR",
+  "cut": "v02",
   "credits": "C.O.D.E.X. · Um RPG de Lipo",
   "scenes": [
-    {"id":"opening","seconds":5,"cues":[[0.7,4.6,"Como o C.O.D.E.X. resolve\numa ação incerta?"]]},
-    {"id":"stakes","seconds":11,"cues":[[0.25,3.7,"Iara tenta entender o sinal\nda lamparina do moinho."],[3.8,7.1,"Há incerteza e a espera\npode pôr alguém em risco."],[7.2,10.7,"Quando o desfecho é incerto\ne a consequência importa, há uma Provação."]]},
-    {"id":"attributes","seconds":11,"cues":[[0.25,3.6,"Diga o que você quer fazer\ne como pretende agir."],[3.7,7.0,"A dupla de atributos representa\na sua abordagem."],[7.1,10.7,"Iara usa Instinto, um d8,\ne Cognição, um d4."]]},
-    {"id":"roll","seconds":11,"cues":[[0.25,4.4,"Antes da rolagem, o Mestre anuncia\no Limiar da Provação. Aqui, sete."],[4.6,7.3,"Role os dois dados.\nIara tira cinco e três."],[7.5,10.7,"Some os resultados.\nO total é oito."]]},
-    {"id":"margin","seconds":7,"cues":[[0.3,3.5,"Subtraia o Limiar do total.\nOito menos sete dá mais um."],[3.6,6.8,"Essa diferença é a margem.\nEla indica a Intensidade."]]},
-    {"id":"intensity","seconds":9,"cues":[[0.25,3.4,"Mais um cai em Ordinário.\nIara alcança o objetivo, com um custo."],[3.5,8.8,"Ela entende o pedido de socorro,\nmas a água já cobriu o caminho mais fácil."]]},
-    {"id":"closing","seconds":5,"cues":[[0.35,4.8,"No próximo episódio,\nRolagem Alta e Rolagem Baixa."]]}
+    {"id":"opening","seconds":5,"cues":[[0.6,4.65,"Uma luz pisca no moinho.\nIara tenta entender o sinal."]]},
+    {"id":"stakes","seconds":12,"cues":[[0.3,4.05,"É um pedido de socorro?\nEsperar pode pôr alguém em risco."],[4.25,8.85,"Quando o desfecho é incerto e a consequência\nimporta, a mesa usa uma Provação."],[9,11.7,"Diga seu objetivo\ne como você vai agir."]]},
+    {"id":"attributes","seconds":16,"cues":[[0.3,4.75,"Escolha a dupla de atributos\nque representa a abordagem."],[4.95,10.1,"Iara presta atenção à luz com Instinto\ne tenta entender o padrão com Cognição."],[10.3,15.65,"Cada atributo fornece um dado.\nPara Iara, um d8 de Instinto e um d4 de Cognição."]]},
+    {"id":"roll","seconds":17,"cues":[[0.3,4.55,"Antes dos dados, o Mestre anuncia\no Limiar da Provação, ou LP."],[4.75,8.8,"Cinco, sete, nove e onze são referências.\nAqui, o Mestre escolheu sete."],[9.05,13.35,"Role os dois dados.\nIara tira cinco e três."],[13.55,16.7,"Some os dados.\nO total de Iara é oito."]]},
+    {"id":"margin","seconds":11,"cues":[[0.3,4.7,"Agora, subtraia o Limiar do total.\nOito menos sete dá mais um."],[4.95,7.95,"Essa diferença tem nome.\nÉ a margem."],[8.15,10.75,"A margem indica\na Intensidade do resultado."]]},
+    {"id":"intensity","seconds":16,"cues":[[0.3,4.65,"A escala tem cinco Intensidades.\nRuinoso e Malogrado são falhas."],[4.85,8.8,"Notável e Absoluto\nsão as faixas mais altas de sucesso."],[9,12.95,"Ordinário vai de menos um a mais um.\nÉ um sucesso com custo."],[13.15,15.65,"O mais um de Iara\ncai em Ordinário."]]},
+    {"id":"outcome","seconds":12,"cues":[[0.3,4.55,"Iara entende o pedido de socorro.\nEla conseguiu o que queria."],[4.75,9.05,"Enquanto ela esperava pela próxima luz,\na água cobriu o caminho mais fácil."],[9.25,11.7,"O custo precisa\nfazer sentido na cena."]]},
+    {"id":"closing","seconds":6,"cues":[[0.45,5.45,"No próximo episódio, veja quando usar\na Rolagem Alta e a Rolagem Baixa."]]}
   ]
 }

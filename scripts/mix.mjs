@@ -1,17 +1,26 @@
 export function mixAudio(run, {video, output, duration, voice, music, effects}) {
-  const [fadeIn, fadeOut] = [0.7, 1.5];
+  const fadeIn = 0.7;
+  const fadeOut = 1.5;
   const fit = `aresample=48000,aformat=channel_layouts=stereo,apad,atrim=duration=${duration}`;
+  const audio = [music, voice, effects].filter(Boolean);
   const channels = [
-    `[1:a]${fit},asplit=2[voice][key]`,
-    `[2:a]${fit},volume=-12dB,afade=t=in:d=${fadeIn},afade=t=out:st=${duration-fadeOut}:d=${fadeOut}[music]`,
-    '[music][key]sidechaincompress=threshold=0.025:ratio=8:attack=55:release=360[ducked]'
+    `[1:a]${fit},volume=${voice ? -12 : -5}dB,afade=t=in:d=${fadeIn},afade=t=out:st=${duration-fadeOut}:d=${fadeOut}[music]`
   ];
-  if (effects) channels.push(`[3:a]${fit},volume=-10dB[effects]`);
-  channels.push(`[voice][ducked]${effects ? '[effects]' : ''}amix=inputs=${effects ? 3 : 2}:normalize=0,alimiter=limit=0.85:level=false:latency=true[mix]`);
-  const inputs = [video, voice, music, ...(effects ? [effects] : [])].flatMap((file) => ['-i',file]);
+  if (voice) {
+    channels.push(
+      `[2:a]${fit},asplit=2[voice][key]`,
+      '[music][key]sidechaincompress=threshold=0.025:ratio=8:attack=55:release=360[ducked]'
+    );
+  }
+  if (effects) channels.push(`[${audio.length}:a]${fit},volume=-10dB[effects]`);
+  const source = `${voice ? '[voice][ducked]' : '[music]'}${effects ? '[effects]' : ''}`;
+  const sum = audio.length > 1 ? `amix=inputs=${audio.length}:normalize=0,` : '';
+  channels.push(`${source}${sum}alimiter=limit=0.85:level=false:latency=true[mix]`);
+
   run('ffmpeg', [
-    '-hide_banner', '-loglevel', 'warning', '-y', ...inputs, '-filter_complex', channels.join(';'),
-    '-map', '0:v:0', '-map', '[mix]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
-    '-movflags', '+faststart', output
+    '-hide_banner', '-loglevel', 'warning', '-y',
+    ...[video, ...audio].flatMap((file) => ['-i', file]),
+    '-filter_complex', channels.join(';'), '-map', '0:v:0', '-map', '[mix]',
+    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', output
   ]);
 }

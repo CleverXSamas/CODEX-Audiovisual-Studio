@@ -6,3 +6,10 @@
 - Fonte autoral de playtest 0.3.1 registrada por edição, páginas e hash.
 - Primeiro corte de As Provações com cartelas, dados procedurais d4 e d8, escala de Intensidade, transições e legendas.
 - Renderização de revisão e de Full HD com mixagem opcional na prévia e exportação SRT.
+
+## 0.2.0 · Segundo corte de As Provações
+
+- Exemplo expandido com retomada do moinho, explicação das referências de LP e leitura narrada das Intensidades prevista no roteiro.
+- Nova sequência para mostrar o custo de Ordinário na cena.
+- Trilha instrumental de estudo e efeitos dos dados produzidos localmente por código.
+- Prévia com música e efeitos, exportada em caminho próprio e preparada para a locução humana.

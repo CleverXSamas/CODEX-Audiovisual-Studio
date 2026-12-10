@@ -34,3 +34,9 @@ O mesmo filtro da exportação foi executado em um vídeo de seis segundos com t
 ### Prévia visual verificada
 
 O MP4 de revisão tem 59 segundos, 960 × 540, 24 fps e 1.416 quadros em H.264. O FFmpeg decodificou todo o arquivo sem erros. Foram inspecionados quadros de todas as cenas, com atenção à área da legenda, à leitura do LP antes dos dados e ao destaque de Ordinário. A leitura também foi observada em quadros reduzidos para simular a largura de um celular. A reprodução em aparelho real e a revisão sonora ficam para o próximo corte.
+
+## Corte 0.2
+
+O corte de 95 segundos amplia a explicação do LP, a leitura das Intensidades e o desfecho de Iara. A trilha instrumental de estudo e os efeitos foram escritos por código, em ré dórico, com cordas dedilhadas, bordões graves e percussão pontual. O roteiro e a marcação ficam prontos para receber uma gravação humana. A faixa original do Suno pode entrar na mixagem assim que for identificada. [Direção de locução e pesquisa de elenco](locucao-ep01.md)
+
+A prévia musical foi exportada com vídeo H.264 de 960 × 540 a 24 fps e áudio AAC estéreo. Os 2.280 quadros foram decodificados sem erros. A revisão visual incluiu quadros das oito cenas à largura de 390 px. A mixagem instrumental mediu −24,15 LUFS integrados e pico real de −9,88 dBTP. O sincronismo e a inteligibilidade da locução ficam para a revisão com a gravação.
