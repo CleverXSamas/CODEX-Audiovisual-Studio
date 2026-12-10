@@ -47,4 +47,10 @@ A narração sintética usa Kokoro ONNX v1.0 int8 e a voz brasileira Dora. Foi g
 
 O Suno Free gerou duas versões de **A Lamparina do Moinho** para este episódio. A geração é para uso não comercial nos termos do plano. [Versão A](https://suno.com/song/82913c72-abd8-49ec-8697-c6673f91a2d1) · [Versão B](https://suno.com/song/9073effe-c3c9-469a-a4f3-fc2ae2493596) · [Condições do Suno Free](https://help.suno.com/en/articles/2416769)
 
-As 22 falas foram verificadas dentro dos intervalos de suas legendas. O vídeo narrado com a trilha local tem 95 segundos e áudio AAC estéreo a 48 kHz. A mixagem mediu −17,16 LUFS integrados e pico real de −1,49 dBTP. O FFmpeg decodificou os 2.280 quadros e o áudio sem erros. O download do Suno ainda depende da confirmação de um crédito gratuito. A prévia narrada disponível usa a trilha instrumental local.
+As 22 falas foram verificadas dentro dos intervalos de suas legendas. O vídeo narrado com a trilha local tem 95 segundos e áudio AAC estéreo a 48 kHz. A mixagem mediu −17,16 LUFS integrados e pico real de −1,49 dBTP. O FFmpeg decodificou os 2.280 quadros e o áudio sem erros. Essa primeira prévia narrada usa a trilha instrumental local.
+
+### Prévia com a faixa escolhida
+
+Lipo autorizou a **versão A** de *A Lamparina do Moinho*. O download consumiu um crédito incluído no Suno Free, sem cobrança. O MP3 de origem está em `public/audio/a-lamparina-do-moinho-suno-a.mp3` e tem SHA-256 `76cd185f253c7bda9cf7f95a752b5d1ba25f2651a2a63ab50b48083021bec9f1`. [Faixa no Suno](https://suno.com/song/82913c72-abd8-49ec-8697-c6673f91a2d1)
+
+A mixagem incorpora a faixa escolhida, a locução local e os efeitos do corte. O MP4 `out/ep01-v02-preview-suno-a.mp4` tem 95 segundos, vídeo H.264 a 960 × 540 e áudio AAC estéreo a 48 kHz. O FFmpeg decodificou o arquivo sem erros. A mixagem mediu −17,10 LUFS integrados e pico real de −1,49 dBTP. O fluxo de vídeo corresponde quadro a quadro à prévia já revisada.

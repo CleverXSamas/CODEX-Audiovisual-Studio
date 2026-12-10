@@ -49,7 +49,7 @@ O roteiro de `data/ep01.json` também pode ser narrado localmente com **Kokoro O
 
 ```sh
 .voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin
-npm run preview -- public/audio/voz-kokoro-v02.wav public/audio/trilha-original.wav public/audio/efeitos-v02.wav
+npm run preview -- public/audio/voz-kokoro-v02.wav public/audio/a-lamparina-do-moinho-suno-a.mp3 public/audio/efeitos-v02.wav
 ```
 
 Cada fala é produzida na janela da legenda correspondente. O script expande `LP`, `d8` e `d4` para pronúncia. O FFmpeg ajusta a duração quando necessário e faz a mixagem com trilha e efeitos. Os arquivos WAV originais permanecem disponíveis para substituir locução ou música.
