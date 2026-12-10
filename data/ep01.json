@@ -1,0 +1,16 @@
+{
+  "series": "Anatomia das Regras",
+  "title": "As Provações",
+  "episode": "Episódio I",
+  "locale": "pt-BR",
+  "credits": "C.O.D.E.X. · Um RPG de Lipo",
+  "scenes": [
+    {"id":"opening","seconds":5,"cues":[[0.7,4.6,"Como o C.O.D.E.X. resolve\numa ação incerta?"]]},
+    {"id":"stakes","seconds":11,"cues":[[0.25,3.7,"Iara tenta entender o sinal\nda lamparina do moinho."],[3.8,7.1,"Há incerteza e a espera\npode pôr alguém em risco."],[7.2,10.7,"Quando o desfecho é incerto\ne a consequência importa, há uma Provação."]]},
+    {"id":"attributes","seconds":11,"cues":[[0.25,3.6,"Diga o que você quer fazer\ne como pretende agir."],[3.7,7.0,"A dupla de atributos representa\na sua abordagem."],[7.1,10.7,"Iara usa Instinto, um d8,\ne Cognição, um d4."]]},
+    {"id":"roll","seconds":11,"cues":[[0.25,4.4,"Antes da rolagem, o Mestre anuncia\no Limiar da Provação. Aqui, sete."],[4.6,7.3,"Role os dois dados.\nIara tira cinco e três."],[7.5,10.7,"Some os resultados.\nO total é oito."]]},
+    {"id":"margin","seconds":7,"cues":[[0.3,3.5,"Subtraia o Limiar do total.\nOito menos sete dá mais um."],[3.6,6.8,"Essa diferença é a margem.\nEla indica a Intensidade."]]},
+    {"id":"intensity","seconds":9,"cues":[[0.25,3.4,"Mais um cai em Ordinário.\nIara alcança o objetivo, com um custo."],[3.5,8.8,"Ela entende o pedido de socorro,\nmas a água já cobriu o caminho mais fácil."]]},
+    {"id":"closing","seconds":5,"cues":[[0.35,4.8,"No próximo episódio,\nRolagem Alta e Rolagem Baixa."]]}
+  ]
+}
