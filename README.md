@@ -13,19 +13,20 @@ npm run studio
 npm run preview
 ```
 
-A prévia usa 960 × 540 a 24 quadros por segundo. O render escreve o MP4 com legendas incorporadas e o SRT para revisão em `out/`. O nome do arquivo inclui a revisão do corte e, quando houver áudio, indica se o arquivo contém trilha de estudo sem narração ou locução. Os tempos das legendas do piloto indicam a leitura prevista até a entrada da locução gravada.
+A prévia usa 960 × 540 a 24 quadros por segundo. O render escreve o MP4 com legendas incorporadas e o SRT para revisão em `out/`. O nome do arquivo inclui a revisão do corte e, quando houver áudio, indica se o arquivo contém trilha de estudo sem narração ou locução. No corte narrado, os tempos das legendas acompanham a pista de voz.
 
 ### Corte atual do Episódio I
 
-O corte v03 usa a versão A de *A Lamparina do Moinho*, escolhida por Lipo, como fonte da música. O MP3 recebido do Suno fica em `public/audio/a-lamparina-do-moinho-suno-a.mp3`. O preparo cria uma cópia ajustada ao novo tempo sem modificar o arquivo recebido. A ambiência de água e o contato dos dados são gerados por código.
+O corte v04 segue o protótipo B, **Mesa de jogo**. A ficha de Iara e os dados permanecem como apoio entre as etapas da Provação. O roteiro, as fontes de fala já gravadas e a pausa do exercício ficam em `data/ep01-mesa-roteiro.json`. O Chatterbox produz as falas, e o tempo medido de cada tomada define a cena e as legendas em `data/ep01.json`.
 
 ```sh
-python3 scripts/soundscape.py
-.voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin --output public/audio/voz-kokoro-v03.wav
-npm run render -- public/audio/voz-kokoro-v03.wav public/audio/trilha-suno-a-v03.wav public/audio/efeitos-v03.wav
+.voice/.venv/bin/python scripts/narrate-chatterbox.py
+python3 scripts/soundscape.py --track b
+npm run preview -- public/audio/voz-chatterbox-v04.wav public/audio/trilha-suno-b-v04.wav public/audio/efeitos-v04.wav
+npm run render -- public/audio/voz-chatterbox-v04.wav public/audio/trilha-suno-b-v04.wav public/audio/efeitos-v04.wav
 ```
 
-O MP4 de revisão em Full HD e o SRT saem em `out/`. Para uma prévia em 960 × 540, use `npm run preview` com as mesmas faixas.
+A locução é mantida no ritmo de geração. O preparo da trilha B produz uma cópia adequada à duração do corte e preserva o MP3 recebido do Suno. As fontes de áudio e os modelos ficam fora do Git. O sintetizador usa ONNX Runtime e Tokenizers no ambiente local, com os modelos e a voz padrão do [Chatterbox Multilingual ONNX](https://huggingface.co/onnx-community/chatterbox-multilingual-ONNX) em `.voice/chatterbox/`. O MP4 e o SRT saem em `out/`.
 
 ### Trilha instrumental local
 
@@ -48,13 +49,6 @@ O terceiro arquivo é opcional. A mixagem adapta as faixas para 48 kHz, reduz a 
 - [Fonte e revisão do piloto](docs/piloto.md)
 - [Histórico de produção](CHANGELOG.md)
 
-### Locução sintética de revisão
+### Locução sintética do corte anterior
 
-O roteiro de `data/ep01.json` também pode ser narrado localmente com **Kokoro ONNX**. O script usa o pacote `kokoro-onnx==0.5.0`, o modelo `kokoro-v1.0.int8.onnx` e o banco `voices-v1.0.bin` da [distribuição Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1). A voz padrão é Dora, em português brasileiro. No workspace Cloud, a instalação e os arquivos de modelo estão em `.voice/`, fora do Git.
-
-```sh
-.voice/.venv/bin/python scripts/narrate.py .voice/.models/kokoro-v1.0.int8.onnx .voice/.models/voices-v1.0.bin --output public/audio/voz-kokoro-v03.wav
-npm run preview -- public/audio/voz-kokoro-v03.wav public/audio/trilha-suno-a-v03.wav public/audio/efeitos-v03.wav
-```
-
-Cada fala é produzida na janela da legenda correspondente. O script expande `LP`, `d8` e `d4` para pronúncia. O FFmpeg ajusta a duração quando necessário e faz a mixagem com trilha e efeitos. Os arquivos WAV originais permanecem disponíveis para substituir locução ou música.
+O corte v03 usa a voz Dora, do **Kokoro ONNX**. O histórico do Git preserva o roteiro, a duração e o código daquela montagem no commit `ba4a28d`. Os modelos e as faixas exportadas permanecem no workspace, fora do Git.

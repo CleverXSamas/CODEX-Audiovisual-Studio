@@ -3,19 +3,178 @@
   "title": "As Provações",
   "episode": "Episódio I",
   "locale": "pt-BR",
-  "cut": "v03",
+  "cut": "v04",
   "credits": "Um RPG de Lipo",
-  "practice": {"total": 6, "threshold": 7},
+  "practice": {
+    "total": 6,
+    "threshold": 7
+  },
   "scenes": [
-    {"id":"opening","seconds":8,"cues":[[0.55,4.15,"Uma luz pisca no moinho.\nÉ um pedido de socorro?"],[4.4,7.7,"Iara tenta decifrar o sinal\nantes que seja tarde."]]},
-    {"id":"stakes","seconds":11,"cues":[[0.35,5.5,"Use uma Provação quando o resultado é incerto\ne a consequência importa."],[5.8,10.65,"Diga o que você quer fazer\ne como seu personagem vai agir."]]},
-    {"id":"attributes","seconds":13,"cues":[[0.25,4.15,"Escolha dois atributos que representem\na sua abordagem."],[4.45,8.55,"Iara usa Instinto para perceber a luz\ne Cognição para interpretar o sinal."],[8.85,12.7,"Cada atributo dá um dado.\nAqui, um d8 e um d4."]]},
-    {"id":"threshold","seconds":13,"cues":[[0.25,4.6,"Antes da rolagem, o Mestre anuncia\no Limiar da Provação, ou LP."],[4.9,8.8,"Cinco, sete, nove e onze são referências.\nO Mestre pode escolher outro inteiro."],[9.1,12.65,"Nesta cena,\no Limiar é sete."]]},
-    {"id":"roll","seconds":12,"cues":[[0.45,4.1,"Iara rola os dois dados.\nSai cinco no d8 e três no d4."],[4.35,7.35,"Cinco mais três.\nO total é oito."],[7.65,11.65,"Se houver Auxílio, ele é resolvido\nantes de fechar o resultado."]]},
-    {"id":"margin","seconds":10,"cues":[[0.25,4.35,"Do total, subtraia o Limiar.\nOito menos sete dá mais um."],[4.6,9.65,"Essa diferença é a margem.\nEla aponta a Intensidade do resultado."]]},
-    {"id":"intensity","seconds":14,"cues":[[0.35,4.35,"Ruinoso e Malogrado\nsão faixas de falha."],[4.65,8.55,"Notável e Absoluto são as duas\nfaixas mais altas de sucesso."],[8.8,13.7,"De menos um a mais um, é Ordinário.\nA ação dá certo, com um custo."]]},
-    {"id":"outcome","seconds":10,"cues":[[0.3,4.4,"Com margem de mais um, Iara\nentende o pedido de socorro."],[4.7,9.75,"Enquanto ela espera pela próxima luz,\na água cobre o caminho mais fácil."]]},
-    {"id":"practice","seconds":12,"cues":[[0.35,4.25,"E se o total fosse seis, com Limiar sete?\nQual seria a Intensidade?"],[6.65,11.7,"Seis menos sete dá menos um.\nAinda é Ordinário. Sucesso com custo."]]},
-    {"id":"closing","seconds":6,"cues":[[0.4,5.5,"No próximo episódio, descubra quando usar\na Rolagem Alta e a Rolagem Baixa."]]}
-  ]
+    {
+      "id": "opening",
+      "seconds": 5.833333333333333,
+      "cues": [
+        [
+          0.68,
+          5.0,
+          "Iara vê uma luz no moinho.\nÉ um pedido de socorro?"
+        ]
+      ]
+    },
+    {
+      "id": "stakes",
+      "seconds": 11.291666666666666,
+      "cues": [
+        [
+          0.4,
+          6.49533,
+          "Provação é o teste que a mesa usa quando\no desfecho é incerto e a consequência importa."
+        ],
+        [
+          6.83533,
+          10.488,
+          "Diga o que você quer fazer\ne como seu personagem vai agir."
+        ]
+      ]
+    },
+    {
+      "id": "attributes",
+      "seconds": 14.916666666666666,
+      "cues": [
+        [
+          0.4,
+          3.82938,
+          "Escolha dois atributos\nque representem a abordagem."
+        ],
+        [
+          4.16937,
+          9.64846,
+          "Com Instinto, Iara percebe a luz.\nCom Cognição, ela interpreta o sinal."
+        ],
+        [
+          9.98846,
+          14.10562,
+          "Cada atributo dá um dado.\nAqui, um d8 e um d4."
+        ]
+      ]
+    },
+    {
+      "id": "threshold",
+      "seconds": 11.541666666666666,
+      "cues": [
+        [
+          0.4,
+          5.25767,
+          "Antes de rolar, o Mestre anuncia o Limiar.\nPara Iara, o Limiar é sete."
+        ],
+        [
+          5.59767,
+          10.73104,
+          "Cinco, sete, nove e onze são referências.\nO Mestre pode escolher outro inteiro."
+        ]
+      ]
+    },
+    {
+      "id": "roll",
+      "seconds": 8.875,
+      "cues": [
+        [
+          0.4,
+          2.24,
+          "Iara tira cinco e três."
+        ],
+        [
+          2.58,
+          3.76,
+          "O total é oito."
+        ],
+        [
+          4.1,
+          8.0395,
+          "Se houver Auxílio, ele é resolvido\nantes de fechar o resultado."
+        ]
+      ]
+    },
+    {
+      "id": "margin",
+      "seconds": 7.625,
+      "cues": [
+        [
+          0.4,
+          3.87562,
+          "Subtraia sete de oito para obter a margem."
+        ],
+        [
+          4.21563,
+          6.81562,
+          "Mais um. Ordinário."
+        ]
+      ]
+    },
+    {
+      "id": "intensity",
+      "seconds": 13.333333333333334,
+      "cues": [
+        [
+          0.4,
+          3.16829,
+          "Ruinoso e Malogrado\nsão faixas de falha."
+        ],
+        [
+          3.50829,
+          7.60779,
+          "Notável e Absoluto são as duas\nfaixas mais altas de sucesso."
+        ],
+        [
+          7.94779,
+          12.5125,
+          "De menos um a mais um, é Ordinário.\nA ação dá certo, com um custo."
+        ]
+      ]
+    },
+    {
+      "id": "outcome",
+      "seconds": 8.083333333333334,
+      "cues": [
+        [
+          0.4,
+          2.63129,
+          "Iara entende o pedido de socorro."
+        ],
+        [
+          2.97129,
+          7.27092,
+          "Enquanto ela espera pela próxima luz,\na água cobre o caminho mais fácil."
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "seconds": 13.666666666666666,
+      "cues": [
+        [
+          0.4,
+          4.93138,
+          "E se o total fosse seis, com Limiar sete?\nQual seria a Intensidade?"
+        ],
+        [
+          7.43138,
+          12.83137,
+          "Seis menos sete dá menos um.\nAinda é Ordinário. Sucesso com custo."
+        ]
+      ]
+    },
+    {
+      "id": "closing",
+      "seconds": 5.875,
+      "cues": [
+        [
+          0.4,
+          5.05079,
+          "No próximo episódio, descubra quando usar\na Rolagem Alta e a Rolagem Baixa."
+        ]
+      ]
+    }
+  ],
+  "approach": "mesa"
 }

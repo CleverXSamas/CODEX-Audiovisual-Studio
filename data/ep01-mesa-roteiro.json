@@ -1,0 +1,137 @@
+[
+  {
+    "id": "opening",
+    "takes": [
+      {
+        "text": "Iara vê uma luz no moinho.\nÉ um pedido de socorro?",
+        "audio": [
+          ".voice/chatterbox-audicao.wav",
+          0,
+          4.32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stakes",
+    "takes": [
+      {
+        "text": "Provação é o teste que a mesa usa quando\no desfecho é incerto e a consequência importa."
+      },
+      {
+        "text": "Diga o que você quer fazer\ne como seu personagem vai agir."
+      }
+    ]
+  },
+  {
+    "id": "attributes",
+    "takes": [
+      {
+        "text": "Escolha dois atributos\nque representem a abordagem."
+      },
+      {
+        "text": "Com Instinto, Iara percebe a luz.\nCom Cognição, ela interpreta o sinal."
+      },
+      {
+        "text": "Cada atributo dá um dado.\nAqui, um d8 e um d4.",
+        "spoken": "Cada atributo dá um dado. Aqui, um dê oito e um dê quatro."
+      }
+    ]
+  },
+  {
+    "id": "threshold",
+    "takes": [
+      {
+        "text": "Antes de rolar, o Mestre anuncia o Limiar.\nPara Iara, o Limiar é sete."
+      },
+      {
+        "text": "Cinco, sete, nove e onze são referências.\nO Mestre pode escolher outro inteiro."
+      }
+    ]
+  },
+  {
+    "id": "roll",
+    "takes": [
+      {
+        "text": "Iara tira cinco e três.",
+        "audio": [
+          ".voice/prototipos-ep01/resultado.wav",
+          0,
+          1.84
+        ]
+      },
+      {
+        "text": "O total é oito.",
+        "audio": [
+          ".voice/prototipos-ep01/resultado.wav",
+          1.89,
+          3.07
+        ]
+      },
+      {
+        "text": "Se houver Auxílio, ele é resolvido\nantes de fechar o resultado."
+      }
+    ]
+  },
+  {
+    "id": "margin",
+    "takes": [
+      {
+        "text": "Subtraia sete de oito para obter a margem."
+      },
+      {
+        "text": "Mais um. Ordinário.",
+        "audio": [
+          ".voice/prototipos-ep01/resultado.wav",
+          5.0,
+          7.6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intensity",
+    "takes": [
+      {
+        "text": "Ruinoso e Malogrado\nsão faixas de falha."
+      },
+      {
+        "text": "Notável e Absoluto são as duas\nfaixas mais altas de sucesso."
+      },
+      {
+        "text": "De menos um a mais um, é Ordinário.\nA ação dá certo, com um custo."
+      }
+    ]
+  },
+  {
+    "id": "outcome",
+    "takes": [
+      {
+        "text": "Iara entende o pedido de socorro."
+      },
+      {
+        "text": "Enquanto ela espera pela próxima luz,\na água cobre o caminho mais fácil."
+      }
+    ]
+  },
+  {
+    "id": "practice",
+    "takes": [
+      {
+        "text": "E se o total fosse seis, com Limiar sete?\nQual seria a Intensidade?",
+        "pause": 2.5
+      },
+      {
+        "text": "Seis menos sete dá menos um.\nAinda é Ordinário. Sucesso com custo."
+      }
+    ]
+  },
+  {
+    "id": "closing",
+    "takes": [
+      {
+        "text": "No próximo episódio, descubra quando usar\na Rolagem Alta e a Rolagem Baixa."
+      }
+    ]
+  }
+]

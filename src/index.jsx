@@ -4,6 +4,7 @@ import episode from '../data/ep01.json';
 import rules from '../data/playtest-031.json';
 import {Die} from './dice';
 import {Engraving} from './engraving';
+import {MesaEpisodeScene} from './mesa-ep01';
 import {durationSeconds, intensityFor, rangeLabel, signed, summarizeRoll} from './rules.mjs';
 
 const parchment = '#f4e4c9';
@@ -316,6 +317,9 @@ function Scene({scene}) {
   const [Component,dark] = scenes[scene.id];
   const enter = progress(t,0,.42);
   const cue = scene.cues.find(([start,end]) => t >= start && t < end);
+  if (episode.approach === 'mesa') {
+    return <><MesaEpisodeScene t={t} scene={scene} episode={episode} rules={rules}/><Caption cue={cue}/></>;
+  }
   return <>
     <Page dark={dark}/>
     <g opacity={.66 + enter*.34} transform={`translate(${(1-enter)*11} 0)`}><Component t={t}/></g>
@@ -329,7 +333,7 @@ function Episode() {
     <svg viewBox="0 0 1920 1080" role="img" aria-label={episode.title}>
       {episode.scenes.map((scene) => {
         const from = offset;
-        const durationInFrames = scene.seconds*fps;
+        const durationInFrames = Math.round(scene.seconds*fps);
         offset += durationInFrames;
         return <Sequence key={scene.id} name={scene.id} from={from} durationInFrames={durationInFrames} layout="none">
           <Scene scene={scene}/>
@@ -341,7 +345,7 @@ function Episode() {
 
 function Root() {
   return <Composition id="AsProvacoes" component={Episode} width={1920} height={1080}
-    fps={fps} durationInFrames={durationSeconds(episode.scenes)*fps}/>;
+    fps={fps} durationInFrames={Math.round(durationSeconds(episode.scenes)*fps)}/>;
 }
 
 registerRoot(Root);

@@ -26,3 +26,9 @@
 - Inclui a escolha de outro LP inteiro, a ordem de resolução de Auxílio e um exercício com margem −1.
 - Legendas maiores, vozes reajustadas e efeitos de água e dados sincronizados com a imagem.
 - Adaptação da faixa A do Suno para a duração de 109 segundos e exportação Full HD de revisão.
+
+## 0.4.0 · Mesa de jogo
+
+- Abordagem B adotada para o Episódio I, com ficha de personagem, bandeja de dados e cartelas de consulta.
+- Narração refeita com Chatterbox em velocidade natural. Os tempos do roteiro e das legendas acompanham as tomadas.
+- Faixa B de *A Lamparina do Moinho* no corte, com áudio de contato dos dados e pausa para o exercício.

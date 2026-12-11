@@ -1,4 +1,5 @@
 """Prepara a trilha aprovada e os efeitos do corte atual de As Provações."""
+import argparse
 import json
 from pathlib import Path
 import subprocess
@@ -12,6 +13,9 @@ AUDIO = ROOT / 'public/audio'
 RATE = 24_000
 episode = json.loads((ROOT / 'data/ep01.json').read_text())
 cut = episode['cut']
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--track', choices=('a','b'), default='b' if episode.get('approach') == 'mesa' else 'a')
+track = parser.parse_args().track
 starts = {}
 duration = 0
 for scene in episode['scenes']:
@@ -45,14 +49,16 @@ def tap():
 
 place(ambience(7.9, .17), starts['opening'], .11)
 place(ambience(9.6, .71), starts['outcome'], .13)
-for offset, gain in [(1.55, 1), (1.75, .84), (2.25,.28), (2.45,.23)]:
-    place(tap(), starts['roll'] + offset, gain)
+roll_scene = next(scene for scene in episode['scenes'] if scene['id'] == 'roll')
+first_contact = roll_scene['cues'][0][0] - .19 + 1.95*.64 if episode.get('approach') == 'mesa' else 1.55
+for offset, gain in [(0, 1), (.15, .84), (.70,.28), (.85,.23)]:
+    place(tap(), starts['roll'] + first_contact + offset, gain)
 
 with wave.open(str(AUDIO / f'efeitos-{cut}.wav'), 'wb') as file:
     file.setparams((1, 2, RATE, 0, 'NONE', 'not compressed'))
     file.writeframes(np.rint(np.clip(effects, -1, 1)*32767).astype('<i2').tobytes())
 
-original = AUDIO / 'a-lamparina-do-moinho-suno-a.mp3'
+original = AUDIO / f'a-lamparina-do-moinho-suno-{track}.mp3'
 probe = subprocess.run([
     'ffprobe', '-v', 'error', '-show_entries', 'format=duration',
     '-of', 'default=noprint_wrappers=1:nokey=1', str(original)
@@ -61,6 +67,6 @@ tempo = float(probe.stdout) / duration
 subprocess.run([
     'ffmpeg', '-v', 'error', '-y', '-i', str(original), '-map', '0:a:0',
     '-af', f'atempo={tempo:.9f},apad,atrim=duration={duration}',
-    '-ar', '48000', '-c:a', 'pcm_s24le', str(AUDIO / f'trilha-suno-a-{cut}.wav')
+    '-ar', '48000', '-c:a', 'pcm_s24le', str(AUDIO / f'trilha-suno-{track}-{cut}.wav')
 ], check=True)
-print(f'{duration}s · trilha A e efeitos para {cut}')
+print(f'{duration:.3f}s · trilha {track.upper()} e efeitos para {cut}')

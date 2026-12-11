@@ -50,3 +50,7 @@ Lipo aprovou os exercícios de encerramento e pediu melhoria da voz usada no cor
 A audição compara a voz Dora do corte com Alex, ambos do Kokoro, e a voz padrão do Chatterbox Multilingual. As amostras são locais, sem trilha e em níveis próximos, para que a escolha se concentre na fala. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) · [Chatterbox Multilingual ONNX](https://huggingface.co/onnx-community/chatterbox-multilingual-ONNX)
 
 Lipo considerou as três amostras abaixo do nível desejado. O Chatterbox foi o mais próximo entre os três e segue como referência de teste. A tomada na cena do Limiar usa a faixa A e mantém o intervalo de legendas do corte v03. Duas falas foram aceleradas acima de 10% para caber no teste. Para avaliar uma gravação humana, há um vídeo-guia de 109 segundos sem faixa de áudio e um roteiro com as 23 entradas de voz. [Teste em cena](../out/audicao-ep01/chatterbox-cena-limiar.mp4) · [Vídeo-guia](../out/gravacao-ep01/ep01-guia-sem-voz.mp4) · [Roteiro marcado](../out/gravacao-ep01/ep01-guia-de-gravacao.md)
+
+## Locução do corte de mesa
+
+A versão de mesa usa o Chatterbox em velocidade natural, a partir da escolha de Lipo após a audição. As pausas da montagem são inseridas entre as tomadas. A fala e a posição das legendas são determinadas pelo mesmo arquivo de roteiro. A pergunta do exercício mantém um intervalo de 2,5 segundos antes da resposta.

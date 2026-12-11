@@ -64,3 +64,13 @@ A gravura vetorial, a luz e o avanço da água foram desenhados por código para
 A faixa A foi reaproveitada com ajuste de tempo que mantém a altura musical, a partir do MP3 preservado. Não foi preciso gerar outra música. O roteiro foi sintetizado novamente com a voz local Dora. As 23 falas ficaram dentro das janelas de legenda.
 
 A exportação Full HD de revisão tem 1.920 × 1.080 a 24 fps, 2.616 quadros e áudio AAC estéreo a 48 kHz. Os fluxos de áudio e vídeo começam juntos e têm 109 segundos. A mixagem final mediu −17,13 LUFS integrados e pico real de −1,46 dBTP. Todos os quadros e o áudio decodificaram sem erro. No próprio MP4 foram verificados o início e a parada dos dados, o avanço da água e os momentos anterior e posterior à resposta do exercício. [MP4 de revisão](../out/ep01-v03-full-locucao.mp4) · [SRT](../out/ep01-v03-full-locucao.srt)
+
+## Corte 0.4 · Mesa de jogo
+
+A direção B escolhida por Lipo leva a ficha de Iara, o Limiar e a bandeja de dados do protótipo ao episódio inteiro. A leitura de Intensidade usa cartelas de consulta e, no exercício, o total 6 e o LP 7 ficam visíveis durante a pausa. O cálculo e o resultado entram depois da pergunta.
+
+O roteiro de voz está em `data/ep01-mesa-roteiro.json`, e o arranjo de cena em `src/mesa-ep01.jsx`. O Chatterbox usa as tomadas originais no ritmo em que foram geradas. O compilador mede as falas, insere as pausas e escreve a duração de cada cena e legenda. A faixa de música usa uma cópia da versão B ajustada ao tempo do episódio. Esse ajuste está no preparo da música e é independente da locução.
+
+A faixa B de *A Lamparina do Moinho* foi baixada com um dos créditos gratuitos autorizados. A matriz é `public/audio/a-lamparina-do-moinho-suno-b.mp3` e tem SHA-256 `c591eacca766fa6b442d98b48eca1e41df38704b723900283350f43d1d85a278`. [Faixa B no Suno](https://suno.com/song/9073effe-c3c9-469a-a4f3-fc2ae2493596) · [Condições do plano gratuito](https://help.suno.com/en/articles/2416769)
+
+Foram verificadas 21 janelas de fala e quatro testes de regras e roteiro. Uma transcrição local de apoio permitiu revisar os trechos de Provação, Limiar e margem antes da exportação. A decodificação completa do MP4 passou sem erros. A exportação tem 2.425 quadros, 1.920 × 1.080, 24 fps e 101,042 segundos, com áudio AAC estéreo. A mixagem mede −16,59 LUFS integrados e pico real de −1,49 dBTP. No vídeo exportado, foram inspecionados os dados de Iara, a pausa com a pergunta do exercício e a resposta de margem −1. [MP4 Full HD](../out/ep01-v04-full-locucao.mp4) · [Legendas SRT](../out/ep01-v04-full-locucao.srt)
