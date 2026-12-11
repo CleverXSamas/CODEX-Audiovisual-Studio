@@ -1,0 +1,109 @@
+1
+00:00:00,600 --> 00:00:04,650
+Uma luz pisca no moinho.
+Iara tenta entender o sinal.
+
+2
+00:00:05,300 --> 00:00:09,050
+É um pedido de socorro?
+Esperar pode pôr alguém em risco.
+
+3
+00:00:09,250 --> 00:00:13,850
+Quando o desfecho é incerto e a consequência
+importa, a mesa usa uma Provação.
+
+4
+00:00:14,000 --> 00:00:16,700
+Diga seu objetivo
+e como você vai agir.
+
+5
+00:00:17,300 --> 00:00:21,750
+Escolha a dupla de atributos
+que representa a abordagem.
+
+6
+00:00:21,950 --> 00:00:27,100
+Iara presta atenção à luz com Instinto
+e tenta entender o padrão com Cognição.
+
+7
+00:00:27,300 --> 00:00:32,650
+Cada atributo fornece um dado.
+Para Iara, um d8 de Instinto e um d4 de Cognição.
+
+8
+00:00:33,300 --> 00:00:37,550
+Antes dos dados, o Mestre anuncia
+o Limiar da Provação, ou LP.
+
+9
+00:00:37,750 --> 00:00:41,800
+Cinco, sete, nove e onze são referências.
+Aqui, o Mestre escolheu sete.
+
+10
+00:00:42,050 --> 00:00:46,350
+Role os dois dados.
+Iara tira cinco e três.
+
+11
+00:00:46,550 --> 00:00:49,700
+Some os dados.
+O total de Iara é oito.
+
+12
+00:00:50,300 --> 00:00:54,700
+Agora, subtraia o Limiar do total.
+Oito menos sete dá mais um.
+
+13
+00:00:54,950 --> 00:00:57,950
+Essa diferença tem nome.
+É a margem.
+
+14
+00:00:58,150 --> 00:01:00,750
+A margem indica
+a Intensidade do resultado.
+
+15
+00:01:01,300 --> 00:01:05,650
+A escala tem cinco Intensidades.
+Ruinoso e Malogrado são falhas.
+
+16
+00:01:05,850 --> 00:01:09,800
+Notável e Absoluto
+são as faixas mais altas de sucesso.
+
+17
+00:01:10,000 --> 00:01:13,950
+Ordinário vai de menos um a mais um.
+É um sucesso com custo.
+
+18
+00:01:14,150 --> 00:01:16,650
+O mais um de Iara
+cai em Ordinário.
+
+19
+00:01:17,300 --> 00:01:21,550
+Iara entende o pedido de socorro.
+Ela conseguiu o que queria.
+
+20
+00:01:21,750 --> 00:01:26,050
+Enquanto ela esperava pela próxima luz,
+a água cobriu o caminho mais fácil.
+
+21
+00:01:26,250 --> 00:01:28,700
+O custo precisa
+fazer sentido na cena.
+
+22
+00:01:29,450 --> 00:01:34,450
+No próximo episódio, veja quando usar
+a Rolagem Alta e a Rolagem Baixa.

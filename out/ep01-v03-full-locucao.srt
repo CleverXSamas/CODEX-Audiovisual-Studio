@@ -1,0 +1,114 @@
+1
+00:00:00,550 --> 00:00:04,150
+Uma luz pisca no moinho.
+É um pedido de socorro?
+
+2
+00:00:04,400 --> 00:00:07,700
+Iara tenta decifrar o sinal
+antes que seja tarde.
+
+3
+00:00:08,350 --> 00:00:13,500
+Use uma Provação quando o resultado é incerto
+e a consequência importa.
+
+4
+00:00:13,800 --> 00:00:18,650
+Diga o que você quer fazer
+e como seu personagem vai agir.
+
+5
+00:00:19,250 --> 00:00:23,150
+Escolha dois atributos que representem
+a sua abordagem.
+
+6
+00:00:23,450 --> 00:00:27,550
+Iara usa Instinto para perceber a luz
+e Cognição para interpretar o sinal.
+
+7
+00:00:27,850 --> 00:00:31,700
+Cada atributo dá um dado.
+Aqui, um d8 e um d4.
+
+8
+00:00:32,250 --> 00:00:36,600
+Antes da rolagem, o Mestre anuncia
+o Limiar da Provação, ou LP.
+
+9
+00:00:36,900 --> 00:00:40,800
+Cinco, sete, nove e onze são referências.
+O Mestre pode escolher outro inteiro.
+
+10
+00:00:41,100 --> 00:00:44,650
+Nesta cena,
+o Limiar é sete.
+
+11
+00:00:45,450 --> 00:00:49,100
+Iara rola os dois dados.
+Sai cinco no d8 e três no d4.
+
+12
+00:00:49,350 --> 00:00:52,350
+Cinco mais três.
+O total é oito.
+
+13
+00:00:52,650 --> 00:00:56,650
+Se houver Auxílio, ele é resolvido
+antes de fechar o resultado.
+
+14
+00:00:57,250 --> 00:01:01,350
+Do total, subtraia o Limiar.
+Oito menos sete dá mais um.
+
+15
+00:01:01,600 --> 00:01:06,650
+Essa diferença é a margem.
+Ela aponta a Intensidade do resultado.
+
+16
+00:01:07,350 --> 00:01:11,350
+Ruinoso e Malogrado
+são faixas de falha.
+
+17
+00:01:11,650 --> 00:01:15,550
+Notável e Absoluto são as duas
+faixas mais altas de sucesso.
+
+18
+00:01:15,800 --> 00:01:20,700
+De menos um a mais um, é Ordinário.
+A ação dá certo, com um custo.
+
+19
+00:01:21,300 --> 00:01:25,400
+Com margem de mais um, Iara
+entende o pedido de socorro.
+
+20
+00:01:25,700 --> 00:01:30,750
+Enquanto ela espera pela próxima luz,
+a água cobre o caminho mais fácil.
+
+21
+00:01:31,350 --> 00:01:35,250
+E se o total fosse seis, com Limiar sete?
+Qual seria a Intensidade?
+
+22
+00:01:37,650 --> 00:01:42,700
+Seis menos sete dá menos um.
+Ainda é Ordinário. Sucesso com custo.
+
+23
+00:01:43,400 --> 00:01:48,500
+No próximo episódio, descubra quando usar
+a Rolagem Alta e a Rolagem Baixa.

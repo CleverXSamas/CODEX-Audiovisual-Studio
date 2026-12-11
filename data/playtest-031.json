@@ -1,0 +1,25 @@
+{
+  "version": "0.3.1",
+  "source": {
+    "name": "CODEX_0-3-1_Playtest_Nova_Diagramacao _1_.pdf",
+    "sha256": "a571c66598adb1c635521806394791646bf1e130099c1fee24397deae0039950",
+    "pages": {"basics": 4, "attributesAndIntensity": 5, "character": 6, "commonTrial": 8}
+  },
+  "attributes": ["Tenacidade", "Instinto", "Cognição", "Eloquência"],
+  "referenceThresholds": [5, 7, 9, 11],
+  "intensities": [
+    {"name": "Ruinoso", "min": null, "max": -5},
+    {"name": "Malogrado", "min": -4, "max": -2},
+    {"name": "Ordinário", "min": -1, "max": 1},
+    {"name": "Notável", "min": 2, "max": 4},
+    {"name": "Absoluto", "min": 5, "max": null}
+  ],
+  "example": {
+    "character": "Iara",
+    "threshold": 7,
+    "dice": [
+      {"attribute": "Instinto", "sides": 8, "value": 5},
+      {"attribute": "Cognição", "sides": 4, "value": 3}
+    ]
+  }
+}

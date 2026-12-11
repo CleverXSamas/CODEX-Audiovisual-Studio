@@ -1,0 +1,11 @@
+{
+  "duration": 21,
+  "cues": [
+    [0.45, 2.4, "Iara vê uma luz no moinho."],
+    [2.4, 4.77, "É um pedido de socorro?"],
+    [5.23, 9.57, "Antes de rolar os dados, o Mestre anuncia\no Limiar da Provação."],
+    [9.57, 11.51, "Nesta cena, sete."],
+    [12.01, 15.14, "Iara tira cinco e três.\nO total é oito."],
+    [15.14, 19.61, "A margem é oito menos sete.\nMais um. Ordinário."]
+  ]
+}

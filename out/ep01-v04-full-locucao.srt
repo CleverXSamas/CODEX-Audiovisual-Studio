@@ -1,0 +1,99 @@
+1
+00:00:00,680 --> 00:00:05,000
+Iara vê uma luz no moinho.
+É um pedido de socorro?
+
+2
+00:00:06,233 --> 00:00:12,329
+Provação é o teste que a mesa usa quando
+o desfecho é incerto e a consequência importa.
+
+3
+00:00:12,669 --> 00:00:16,321
+Diga o que você quer fazer
+e como seu personagem vai agir.
+
+4
+00:00:17,525 --> 00:00:20,954
+Escolha dois atributos
+que representem a abordagem.
+
+5
+00:00:21,294 --> 00:00:26,773
+Com Instinto, Iara percebe a luz.
+Com Cognição, ela interpreta o sinal.
+
+6
+00:00:27,113 --> 00:00:31,231
+Cada atributo dá um dado.
+Aqui, um d8 e um d4.
+
+7
+00:00:32,442 --> 00:00:37,299
+Antes de rolar, o Mestre anuncia o Limiar.
+Para Iara, o Limiar é sete.
+
+8
+00:00:37,639 --> 00:00:42,773
+Cinco, sete, nove e onze são referências.
+O Mestre pode escolher outro inteiro.
+
+9
+00:00:43,983 --> 00:00:45,823
+Iara tira cinco e três.
+
+10
+00:00:46,163 --> 00:00:47,343
+O total é oito.
+
+11
+00:00:47,683 --> 00:00:51,623
+Se houver Auxílio, ele é resolvido
+antes de fechar o resultado.
+
+12
+00:00:52,858 --> 00:00:56,334
+Subtraia sete de oito para obter a margem.
+
+13
+00:00:56,674 --> 00:00:59,274
+Mais um. Ordinário.
+
+14
+00:01:00,483 --> 00:01:03,252
+Ruinoso e Malogrado
+são faixas de falha.
+
+15
+00:01:03,592 --> 00:01:07,691
+Notável e Absoluto são as duas
+faixas mais altas de sucesso.
+
+16
+00:01:08,031 --> 00:01:12,596
+De menos um a mais um, é Ordinário.
+A ação dá certo, com um custo.
+
+17
+00:01:13,817 --> 00:01:16,048
+Iara entende o pedido de socorro.
+
+18
+00:01:16,388 --> 00:01:20,688
+Enquanto ela espera pela próxima luz,
+a água cobre o caminho mais fácil.
+
+19
+00:01:21,900 --> 00:01:26,431
+E se o total fosse seis, com Limiar sete?
+Qual seria a Intensidade?
+
+20
+00:01:28,931 --> 00:01:34,331
+Seis menos sete dá menos um.
+Ainda é Ordinário. Sucesso com custo.
+
+21
+00:01:35,567 --> 00:01:40,217
+No próximo episódio, descubra quando usar
+a Rolagem Alta e a Rolagem Baixa.

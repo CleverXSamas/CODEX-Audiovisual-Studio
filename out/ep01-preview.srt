@@ -1,0 +1,74 @@
+1
+00:00:00,700 --> 00:00:04,600
+Como o C.O.D.E.X. resolve
+uma ação incerta?
+
+2
+00:00:05,250 --> 00:00:08,700
+Iara tenta entender o sinal
+da lamparina do moinho.
+
+3
+00:00:08,800 --> 00:00:12,100
+Há incerteza e a espera
+pode pôr alguém em risco.
+
+4
+00:00:12,200 --> 00:00:15,700
+Quando o desfecho é incerto
+e a consequência importa, há uma Provação.
+
+5
+00:00:16,250 --> 00:00:19,600
+Diga o que você quer fazer
+e como pretende agir.
+
+6
+00:00:19,700 --> 00:00:23,000
+A dupla de atributos representa
+a sua abordagem.
+
+7
+00:00:23,100 --> 00:00:26,700
+Iara usa Instinto, um d8,
+e Cognição, um d4.
+
+8
+00:00:27,250 --> 00:00:31,400
+Antes da rolagem, o Mestre anuncia
+o Limiar da Provação. Aqui, sete.
+
+9
+00:00:31,600 --> 00:00:34,300
+Role os dois dados.
+Iara tira cinco e três.
+
+10
+00:00:34,500 --> 00:00:37,700
+Some os resultados.
+O total é oito.
+
+11
+00:00:38,300 --> 00:00:41,500
+Subtraia o Limiar do total.
+Oito menos sete dá mais um.
+
+12
+00:00:41,600 --> 00:00:44,800
+Essa diferença é a margem.
+Ela indica a Intensidade.
+
+13
+00:00:45,250 --> 00:00:48,400
+Mais um cai em Ordinário.
+Iara alcança o objetivo, com um custo.
+
+14
+00:00:48,500 --> 00:00:53,800
+Ela entende o pedido de socorro,
+mas a água já cobriu o caminho mais fácil.
+
+15
+00:00:54,350 --> 00:00:58,800
+No próximo episódio,
+Rolagem Alta e Rolagem Baixa.
