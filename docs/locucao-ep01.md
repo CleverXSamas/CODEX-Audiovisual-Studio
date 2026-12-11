@@ -42,3 +42,9 @@ As indicações consideram as categorias disponíveis nos perfis. A decisão de 
 ## Alternativa de revisão sem contratação
 
 O corte narrado usa a voz sintética Dora, do modelo Kokoro, gerada localmente a partir do roteiro em português brasileiro. Cada fala acompanha a respectiva legenda. As orientações acima continuam disponíveis para gravar uma versão humana.
+
+## Audição depois do corte v03
+
+Lipo aprovou os exercícios de encerramento e pediu melhoria da voz usada no corte. A próxima revisão de locução começa com um trecho curto e comparável. O teste inclui a pergunta do moinho e a pronúncia de “Limiar da Provação”. A escolha da voz deve priorizar a inteligibilidade, a dicção e o ritmo de alguém explicando à mesa. A mixagem e o encaixe no episódio inteiro vêm depois da escolha.
+
+A audição compara a voz Dora do corte com Alex, ambos do Kokoro, e a voz padrão do Chatterbox Multilingual. As amostras são locais, sem trilha e em níveis próximos, para que a escolha se concentre na fala. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) · [Chatterbox Multilingual ONNX](https://huggingface.co/onnx-community/chatterbox-multilingual-ONNX)

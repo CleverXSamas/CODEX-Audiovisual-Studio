@@ -41,3 +41,7 @@ Cada episódio terá sua edição identificada em cena. Os componentes de PT, Si
 ## Dependências e licenças
 
 As versões dos pacotes JavaScript ficam fixadas em `package-lock.json`. Remotion 4.0.549 traz licença própria que inclui uso por pessoas físicas, pequenas empresas elegíveis e avaliação técnica. Consulte os termos da versão instalada ao mudar o enquadramento do estúdio. O projeto usa os binários do sistema para FFmpeg, FFprobe e Chromium. O estudo não redistribui o PDF, os arquivos de fonte nem a música.
+
+## Encerramento didático da série
+
+Os próximos episódios de **Anatomia das Regras** terminam com um exercício breve ligado à mecânica ensinada. Apresente uma situação e uma pergunta, reserve uma pausa de pelo menos dois segundos e revele o raciocínio e a resposta. Use as regras da edição identificada no episódio. No piloto, mudar o total e manter o Limiar permite verificar que margem −1 é Ordinário.
